@@ -1,7 +1,7 @@
 import './About.css';
 
-function About({ name }) {
-  return <div className="about"><h1>{name}</h1></div>;
+function About() {
+  return <div className="about"><h1>About</h1></div>;
 }
 
 export default About;

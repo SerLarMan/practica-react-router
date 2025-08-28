@@ -12,7 +12,7 @@ function Header() {
           <NavLink to="/about" activeClassName="active">About</NavLink>
         </li>
         <li>
-          <NavLink to="/contact" activeClassName="active">Contact</NavLink>
+          <NavLink to="/contact/:title" activeClassName="active">Contact</NavLink>
         </li>
       </ul>
     </nav>

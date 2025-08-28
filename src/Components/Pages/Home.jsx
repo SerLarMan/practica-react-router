@@ -1,9 +1,9 @@
 import "./Home.css";
 
-function Home({ name }) {
+function Home() {
   return (
     <div className="home">
-      <h1>{name}</h1>
+      <h1>Home</h1>
     </div>
   );
 }
