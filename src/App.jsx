@@ -10,9 +10,9 @@ function App() {
     <>
       <Header />
       <Routes>
-        <Route path="/" element={<Home name="Home" />} />
-        <Route path="/about" element={<About name="About" />} />
-        <Route path="/contact" element={<Contact name="Contact" />} />
+        <Route path="/" element={<Home/>} />
+        <Route path="/about" element={<About/>} />
+        <Route path="/contact/:title" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </>

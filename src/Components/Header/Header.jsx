@@ -6,13 +6,13 @@ function Header() {
     <nav>
       <ul>
         <li>
-          <NavLink to="/" activeClassName="active">Home</NavLink>
+          <NavLink to="/" activeclassname="active">Home</NavLink>
         </li>
         <li>
-          <NavLink to="/about" activeClassName="active">About</NavLink>
+          <NavLink to="/about" activeclassname="active">About</NavLink>
         </li>
         <li>
-          <NavLink to="/contact/:title" activeClassName="active">Contact</NavLink>
+          <NavLink to="/contact/Contact" activeclassname="active">Contact</NavLink>
         </li>
       </ul>
     </nav>
